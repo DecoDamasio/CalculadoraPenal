@@ -24,10 +24,10 @@ fun CalculoDatasScreen() {
     var dataInicioStr by remember { mutableStateOf("") }
     var prazoDiasStr by remember { mutableStateOf("") }
 
-    // Formato de exibição brasileiro
+
     val formatter = DateTimeFormatter.ofPattern("dd/MM/yyyy")
 
-    // Tenta calcular a data final dinamicamente se os dados forem válidos
+
     val dataFinalCalculada = remember(dataInicioStr, prazoDiasStr) {
         try {
             val dias = prazoDiasStr.toLongOrNull()
@@ -111,7 +111,7 @@ fun CalculoDatasScreen() {
                 }
             }
 
-            // --- Painel Lateral de Prazos Processuais (Direita) ---
+
             Column(
                 modifier = Modifier
                     .weight(0.8f)

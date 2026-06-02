@@ -85,7 +85,7 @@ fun LivramentoCondicionalScreen() {
                 }
             }
 
-            // Painel informativo lateral
+
             Column(modifier = Modifier.weight(0.8f).border(1.dp, AppCores.ColorAvisoBorda, RoundedCornerShape(8.dp)).background(AppCores.ColorFundoResultado.copy(alpha = 0.5f)).padding(20.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Icon(Icons.Default.Info, contentDescription = null, tint = AppCores.ColorLaranjaDestaque, modifier = Modifier.size(18.dp))

@@ -23,7 +23,7 @@ fun CaptacaoScreen(resultadosSimulados: String) {
     var numeroProcesso by remember { mutableStateOf("") }
     var erroMensagem by remember { mutableStateOf("") }
 
-    // URL oficial de captação fornecida no PDF da Cespedes & Lourenço
+
     val whatsappUrlBase = "https://api.whatsapp.com/send/?phone=5511989498044&text="
 
     Column(
@@ -48,10 +48,10 @@ fun CaptacaoScreen(resultadosSimulados: String) {
         )
 
         Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(24.dp)) {
-            // --- COLUNA DO FORMULÁRIO ---
+
             Column(modifier = Modifier.weight(1.2f), verticalArrangement = Arrangement.spacedBy(12.dp)) {
 
-                // Campo Nome
+
                 Text("Nome Completo *", color = AppCores.ColorTextoClaro, fontSize = 12.sp)
                 OutlinedTextField(
                     value = nome,
@@ -61,7 +61,7 @@ fun CaptacaoScreen(resultadosSimulados: String) {
                     colors = TextFieldDefaults.outlinedTextFieldColors(textColor = AppCores.ColorTextoClaro, unfocusedBorderColor = Color.DarkGray)
                 )
 
-                // Campo WhatsApp
+
                 Text("WhatsApp (com DDD) *", color = AppCores.ColorTextoClaro, fontSize = 12.sp)
                 OutlinedTextField(
                     value = whatsapp,
@@ -72,7 +72,7 @@ fun CaptacaoScreen(resultadosSimulados: String) {
                     colors = TextFieldDefaults.outlinedTextFieldColors(textColor = AppCores.ColorTextoClaro, unfocusedBorderColor = Color.DarkGray)
                 )
 
-                // Campo E-mail
+
                 Text("E-mail (Opcional)", color = AppCores.ColorTextoClaro, fontSize = 12.sp)
                 OutlinedTextField(
                     value = email,
@@ -82,7 +82,7 @@ fun CaptacaoScreen(resultadosSimulados: String) {
                     colors = TextFieldDefaults.outlinedTextFieldColors(textColor = AppCores.ColorTextoClaro, unfocusedBorderColor = Color.DarkGray)
                 )
 
-                // Campo Número do Processo
+
                 Text("Número do Processo (Opcional)", color = AppCores.ColorTextoClaro, fontSize = 12.sp)
                 OutlinedTextField(
                     value = numeroProcesso,
@@ -100,7 +100,7 @@ fun CaptacaoScreen(resultadosSimulados: String) {
 
                 Spacer(modifier = Modifier.height(8.dp))
 
-                // BOTÃO PRINCIPAL DE CALL-TO-ACTION (CTA) VIA WHATSAPP
+
                 Button(
                     onClick = {
                         if (nome.isBlank() || whatsapp.isBlank()) {
@@ -123,12 +123,12 @@ fun CaptacaoScreen(resultadosSimulados: String) {
                     colors = ButtonDefaults.buttonColors(backgroundColor = AppCores.ColorDouradoDestaque),
                     shape = RoundedCornerShape(6.dp)
                 ) {
-                    // Usando emoji de texto em vez de objeto Icon para evitar erros de importação!
+
                     Text("Quero Falar com um Advogado  ➔", color = AppCores.ColorFundoJanela, fontWeight = FontWeight.Bold, fontSize = 15.sp)
                 }
             }
 
-            // --- PAINEL INFORMATIVO LATERAL DE SUPORTE ---
+
             Column(
                 modifier = Modifier
                     .weight(0.8f)

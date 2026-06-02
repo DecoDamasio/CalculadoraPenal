@@ -64,7 +64,7 @@ fun ProgressaoRegimeScreen() {
 
         Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(32.dp)) {
 
-            // --- COLUNA DA ESQUERDA: ENTRADAS E PROGRESSÃO ---
+
             Column(modifier = Modifier.weight(1.1f)) {
                 Text("Pena total (em dias):", color = AppCores.ColorTextoClaro, fontSize = 14.sp)
                 Spacer(modifier = Modifier.height(6.dp))
@@ -125,7 +125,7 @@ fun ProgressaoRegimeScreen() {
                 }
             }
 
-            // --- COLUNA DA DIREITA: LIVRAMENTO CONDICIONAL ---
+
             Column(modifier = Modifier.weight(0.9f).border(1.dp, Color.DarkGray.copy(alpha = 0.3f), RoundedCornerShape(8.dp)).background(AppCores.ColorFundoCard).padding(16.dp)) {
                 Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
                     Text("🔓", fontSize = 18.sp)

@@ -124,7 +124,7 @@ fun AppEstruturaPrincipal() {
                 .fillMaxWidth()
                 .padding(horizontal = 32.dp, vertical = 20.dp)
         ) {
-            // Bloco de Aviso Adaptado
+
             Card(
                 modifier = Modifier.fillMaxWidth(),
                 backgroundColor = AppCores.ColorAvisoFundo,
@@ -148,7 +148,7 @@ fun AppEstruturaPrincipal() {
 
             Spacer(modifier = Modifier.height(20.dp))
 
-            // --- NAVEGAÇÃO DE ABAS ---
+
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 ItemAbaNav("Conversão de Tempo", Icons.Default.Refresh, abaAtual == AbaSelecionada.CONVERSAO) { abaAtual = AbaSelecionada.CONVERSAO }
                 ItemAbaNav("Progressão de Regime", Icons.Default.Info, abaAtual == AbaSelecionada.PROGRESSAO) { abaAtual = AbaSelecionada.PROGRESSAO }
@@ -158,7 +158,7 @@ fun AppEstruturaPrincipal() {
 
             Spacer(modifier = Modifier.height(20.dp))
 
-            // --- CONTAINER DO CONTEÚDO DINÂMICO ---
+
             Card(
                 modifier = Modifier.fillMaxWidth().weight(1f),
                 backgroundColor = AppCores.ColorFundoCard,

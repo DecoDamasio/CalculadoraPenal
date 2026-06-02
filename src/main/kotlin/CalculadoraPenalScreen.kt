@@ -14,7 +14,7 @@ import androidx.compose.ui.unit.sp
 @Composable
 fun CalculadoraPenalScreen() {
     Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(24.dp)) {
-        // Bloco Esquerdo: Dias -> Anos e Meses
+
         Column(
             modifier = Modifier.weight(1f).border(1.dp, Color.DarkGray.copy(alpha = 0.2f), RoundedCornerShape(8.dp)).padding(20.dp)
         ) {
@@ -44,7 +44,7 @@ fun CalculadoraPenalScreen() {
             }
         }
 
-        // Bloco Direito: Anos e Meses -> Dias
+
         Column(
             modifier = Modifier.weight(1f).border(1.dp, Color.DarkGray.copy(alpha = 0.2f), RoundedCornerShape(8.dp)).padding(20.dp)
         ) {
