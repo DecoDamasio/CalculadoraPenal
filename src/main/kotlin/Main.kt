@@ -42,7 +42,7 @@ object AppCores {
 }
 
 enum class AbaSelecionada {
-    CONVERSAO, PROGRESSAO, DATAS
+    CONVERSAO, PROGRESSAO, DATAS,CONTATO
 }
 
 fun main() = application {
@@ -153,6 +153,7 @@ fun AppEstruturaPrincipal() {
                 ItemAbaNav("Conversão de Tempo", Icons.Default.Refresh, abaAtual == AbaSelecionada.CONVERSAO) { abaAtual = AbaSelecionada.CONVERSAO }
                 ItemAbaNav("Progressão de Regime", Icons.Default.Info, abaAtual == AbaSelecionada.PROGRESSAO) { abaAtual = AbaSelecionada.PROGRESSAO }
                 ItemAbaNav("Cálculo de Datas", Icons.Default.DateRange, abaAtual == AbaSelecionada.DATAS) { abaAtual = AbaSelecionada.DATAS }
+                ItemAbaNav("Falar com Advogado", Icons.Default.Info, abaAtual == AbaSelecionada.CONTATO) { abaAtual = AbaSelecionada.CONTATO }
             }
 
             Spacer(modifier = Modifier.height(20.dp))
@@ -169,6 +170,7 @@ fun AppEstruturaPrincipal() {
                         AbaSelecionada.CONVERSAO -> CalculadoraPenalScreen()
                         AbaSelecionada.PROGRESSAO -> ProgressaoRegimeScreen()
                         AbaSelecionada.DATAS -> CalculoDatasScreen()
+                        AbaSelecionada.CONTATO -> CaptacaoScreen(resultadosSimulados = "Simulação realizada via app desktop.")
                     }
                 }
             }
